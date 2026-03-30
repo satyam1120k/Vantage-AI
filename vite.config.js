@@ -4,6 +4,7 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/Vantage-AI/', // Added for GitHub Pages deployment
   plugins: [
     tailwindcss(),
     react()

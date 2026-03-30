@@ -1,5 +1,5 @@
 // api.js
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
+const API_URL = import.meta.env.VITE_API_URL || 'https://vantage-ai-backend.vercel.app';
 
 export async function analyzeResume(jobDescription, resumeFile) {
   const formData = new FormData();
